@@ -1,0 +1,452 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+section{
+    width: 100vw;
+}
+#navbar{
+    height: 70px;
+    width: 100vw;
+    position: sticky;
+    top: 0px;
+    background-image: linear-gradient(to left,rgb(183, 147, 238),rgb(252, 169, 128),rgb(190, 154, 244));
+    display: flex;
+    align-items: center;
+    border-radius: 5px;
+    
+}
+.name{
+    height: inherit;
+    width: 55%;
+    font-size:30px ;
+    display: flex;
+    color: darkblue;
+    align-items: center;
+    padding-left: 250px;
+}
+.details{
+    display: flex;
+    font-size: 20px;
+    justify-content: space-evenly;
+    width:45% ;  
+}
+
+a{
+    border: none;
+    text-decoration: none;
+    color: black;
+}
+.body{
+    height: 400px;
+    width: 100vw;
+    display: flex;
+     border-color: red;
+align-items: center;    
+
+}
+img{
+    
+    height: 300px;
+    width: 150px; 
+    width: 40%;
+    justify-content: center;
+    margin-left: 250px;
+    margin-top: 50px;
+    border-radius: 50%;
+     box-shadow: 0 0 10px 1px black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.body>.para{
+    width: 60%;
+    flex-wrap: wrap;
+    padding: 20px;
+    text-align: justify;
+    line-height: 1.7;
+    padding-right: 140px;   
+}
+i{
+    font-size: 15px;
+    color:hotpink;
+}
+.edu{
+    margin-top: 30px;
+
+    height: 750px;
+    width: 100vw;
+    margin-top: 20px; 
+}
+.card,.card1,.card2{
+    margin-top: 20px;
+    margin: 20px 20px 50px 50px;
+    height: 200px;
+    width: 1365px;
+   padding-left: 20px;
+   font-size: 18px;
+   padding-right: 20px;
+    text-align: start;
+    box-shadow: 0px 0px 5px  black;
+    background-color: white;
+}
+h3{
+    background-color: rgb(199, 180, 250);
+    color: blue;
+    font-size: 20px;
+}
+.skills{
+    margin-top: 50px;
+    height: 300px;
+    text-align: center;
+    width: 100vw;
+}
+.skil{
+    margin-top: 70px;
+    height: 500px;
+    width: 100vw;
+    display: flex;
+    flex-wrap: wrap;
+    font-weight: bolder;
+    justify-content: space-evenly;
+
+}
+.skills~p{
+    margin-top: 10px;
+    text-align: center;
+    font-size: 19px;
+}
+
+.skil>div:first-child>input,.skil>div:nth-child(2)>input,.skil>div:nth-child(3)>input,.skil>div:nth-child(4)>input,.skil>div:last-child>input{
+    height: 10px;
+    width: 180px;
+    border-radius: 25px;
+}
+
+ .pro>h1{
+    text-align: center;
+ }
+ .project{
+    text-align: center;
+ }
+.pro{
+    transform: scale(1,1);
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+.side{
+    height: 25px;
+    display: flex;
+    justify-content: space-around;
+   
+    
+}
+.side>span:first-child{
+    background-color: hotpink;
+     border-radius: 5px;
+}
+.ama,.ecom,.cal,.tra,.java{
+    height: 350px;
+    width: 650px;
+    box-shadow: 0 0 7px gray;
+   margin: 30px;
+    padding: 20px;
+    font-family: sans-serif;
+    font-size: 20px;
+ 
+}
+.pro>.ama>p,.pro>.ecom>p,.pro>.cal>p,.pro>.tra>p,.java>p{
+    font-size: 17px;
+    padding-top: 25px;
+}
+
+
+
+.side>span:nth-child(2){
+    background-color: green;
+    color: darkblue;
+      border-radius: 5px;
+}
+
+.side>span:nth-child(3){
+    background-color: skyblue;
+    color: brown;
+      border-radius: 5px;
+}
+
+.side>span:last-child{
+
+    background-color: white;
+    font-size: 20px;
+    font-weight: bold;
+    box-shadow: 0 0 10px 4px  grey;
+    color: black;
+      border-radius: 5px;
+}
+.side>span:last-child:hover,fieldset>input:hover,textarea:hover,.download:hover,.message:hover{
+  
+    box-shadow: 0 0 20px 2px  crimson;
+}
+
+.ecom>main>.side>span:nth-child(4),.cal>main>.side>span:nth-child(4){
+    background-color: greenyellow;
+    color:brown;
+      border-radius: 5px;
+
+}
+.cal>main>span:nth-child{
+    height: 20px;
+    width: 50px;
+    background-color: red;
+      border-radius: 5px;
+
+}
+li{
+    
+    margin-left: 30px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    font-size: 17px;
+
+}
+.contact{
+    margin-top: 30px;
+    height: 500px;
+    width: 80%;
+    padding-left: 300px;
+     text-align: center; 
+}
+
+fieldset{
+    margin-top: 30px;
+    height: 400px;
+    background-color: antiquewhite;
+     box-shadow: 0 0 5px black;
+
+    /* width: 380px; */
+}
+input{
+    height: 30px;
+    width: 500px;
+    font-size: 15px;
+    padding-left: 5px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px skyblue;
+    border: none;
+    outline: none;
+}
+
+
+textarea{
+      height: 80px;
+    width: 500px;
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 5px;
+    overflow: auto;
+    box-shadow: 0 0 5px skyblue;
+
+    
+}
+input:last-child{
+    height: 30px;
+    width: 90px;
+    font-weight: bold;
+    padding: none;
+    color: white;
+    background-color: blue;
+  font-size: 20px;
+  text-align: center;
+  
+
+}
+.message{
+  font-size: 20px;
+    height: 25px;
+    text-align: center;
+    width:150px;
+    background-color: green;
+    border-radius: 5px;
+    color: white;
+    margin-left: 380px;
+}
+.d{
+    height: 50px;
+}
+.download{
+    font-size: 20px;
+    margin-top: 20px;
+    margin-left: 700px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    width: 155px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px 2px grey;
+    text-align: center;
+    background-color: grey;
+    color: white;
+}
+.footer{
+    font-size: 20px;
+ text-align: center;
+ height: 25px;
+ background-color: rgb(132, 120, 120);
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+   =============================== */
+
+/* ---------- Tablets (max-width: 1024px) ---------- */
+@media (max-width: 1024px) {
+
+    #navbar{
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .name{
+        width: 100%;
+        padding-left: 0;
+        justify-content: center;
+        font-size: 26px;
+    }
+
+    .details{
+        width: 100%;
+        justify-content: space-around;
+        font-size: 18px;
+    }
+
+    .body{
+        flex-direction: column;
+        height: auto;
+        padding: 30px;
+        text-align: center;
+    }
+
+    img{
+        margin: auto;
+        width: 250px;
+        height: 250px;
+    }
+
+    .body>.para{
+        width: 100%;
+        padding: 20px;
+    }
+
+    .card,.card1,.card2{
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    .skills{
+        height: auto;
+    }
+
+    .skil{
+        height: auto;
+        gap: 30px;
+    }
+
+    .pro{
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .ama,.ecom,.cal,.tra{
+        width: 90%;
+        height: auto;
+    }
+
+    .contact{
+        width: 100%;
+        padding-left: 0;
+        display: flex;
+        justify-content: center;
+    }
+
+    fieldset{
+        width: 90%;
+    }
+
+    input, textarea{
+        width: 90%;
+    }
+
+    .message{
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .download{
+        margin: 20px auto;
+    }
+}
+
+/* ---------- Mobile Phones (max-width: 600px) ---------- */
+@media (max-width: 600px) {
+
+    .name{
+        font-size: 22px;
+    }
+
+    .details{
+        flex-wrap: wrap;
+        gap: 10px;
+        font-size: 16px;
+    }
+
+    .details span{
+        padding: 5px;
+    }
+
+    img{
+        width: 200px;
+        height: 200px;
+    }
+
+    h1{
+        font-size: 24px;
+    }
+
+    p, li{
+        font-size: 15px;
+    }
+
+    .side{
+        flex-wrap: wrap;
+        gap: 8px;
+        height: auto;
+        justify-content: center;
+    }
+
+    .side span{
+        font-size: 14px;
+        padding: 3px 6px;
+    }
+
+    input:last-child{
+        width: 120px;
+        font-size: 16px;
+    }
+
+    .footer{
+        font-size: 14px;
+        height: auto;
+        padding: 10px;
+    }
+}
+
+
+
+
+
